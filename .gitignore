@@ -1,0 +1,4 @@
+# Local secret connection token (auto-generated on first run)
+connection-token.txt
+*.token
+.env
